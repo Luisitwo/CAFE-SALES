@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAFÉ 46 SALES — Control Semanal de Yapes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,wght@9..144,100,800..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    <!-- ENCABEZADO OSCURO TOSTADO -->
+    <header class="app-header">
+      <div class="header-container">
+        <div class="header-left">
+          <div class="brand-row">
+            <div class="brand-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Vapor artesanal -->
+                <path d="M23 19C21 15 24 12 22 8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M31 17C29 12 33 9 30 5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M39 19C37 15 40 13 38 9" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+                <!-- Taza -->
+                <path d="M13 26H45V35C45 43.2843 38.2843 50 30 50H28C19.7157 50 13 43.2843 13 35V26Z" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" />
+                <path d="M18 30C23 28.5 35 28.5 40 30" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
+                <!-- Asa -->
+                <path d="M45 29H49.5C52.5376 29 55 31.4624 55 34.5C55 37.5376 52.5376 40 49.5 40H44.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+                <!-- Plato -->
+                <path d="M8 53C14 56 44 56 50 53" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+                <!-- Granos de café -->
+                <ellipse cx="47" cy="57.5" rx="3.5" ry="2.2" transform="rotate(-15 47 57.5)" stroke="#FFFFFF" stroke-width="1.6" />
+                <ellipse cx="55.5" cy="54.5" rx="3" ry="1.9" transform="rotate(20 55.5 54.5)" stroke="#FFFFFF" stroke-width="1.6" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <div class="brand-title-line">
+                <h1 class="brand-title">café 46</h1>
+                <span class="brand-subtitle-tag">SALES</span>
+              </div>
+              <p class="brand-caption">Control Semanal de Yapes • Soles (S/)</p>
+            </div>
+          </div>
+
+          <div class="header-actions">
+            <button type="button" id="btnWhatsapp" class="btn btn-header">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copiar WhatsApp</span>
+            </button>
+            <button type="button" id="btnCsv" class="btn btn-header">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Exportar CSV</span>
+            </button>
+            <button type="button" id="btnBackup" class="btn btn-header">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+              <span>Respaldo</span>
+            </button>
+            <button type="button" id="btnCloseWeek" class="btn
